@@ -44,6 +44,13 @@ The analytical work performed using Pivot Tables, Charts, and conditional functi
 1.  **Top Performers:** The `AVERAGE` function was used to identify top-performing students, and **Conditional Formatting** was applied to automatically highlight the highest averages.
 2.  **Subject Strengths:** The `MAX` function helped to quickly pinpoint each student's highest subject score, which can be used to inform personalized educational feedback.
 
+### Transactions (Based on Transactions)
+
+1.  **Finding Product category:** The `VLOOKUP` function was used to identify the product category in the **retail_sales_dataset**
+   <img width="802" height="326" alt="image" src="https://github.com/user-attachments/assets/986c2521-8a7f-4f46-af19-fa352ad5fb28" />
+
+
+
 ---
 
 ## 📂 Project Structure
